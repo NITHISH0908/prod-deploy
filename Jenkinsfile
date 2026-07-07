@@ -39,6 +39,11 @@
                 }
             }
              stage('DeploytoProd'){
+                input{
+                    message "Ready to deplo in prod ?"
+                    ok 'yes'
+                    submitter 'Nithish0908'
+                }
                 
                 steps{
                 echo "deplying the application to roduction Env"
